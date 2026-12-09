@@ -1,0 +1,8 @@
+settings.gradle.kts
+build.gradle.kts
+gradle.properties
+.gitignore
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/example/islamicapp/MainActivity.kt
+.github/workflows/build.yml
